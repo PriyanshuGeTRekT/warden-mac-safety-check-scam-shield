@@ -23,7 +23,11 @@
 ![Swift](https://img.shields.io/badge/Swift-6-F05138?logo=swift&logoColor=white)
 [![Homebrew](https://img.shields.io/badge/Homebrew-cask-FBB040?logo=homebrew&logoColor=white)](#option-2--install-with-homebrew)
 
-[**⬇️ Download Warden**](https://github.com/PriyanshuGeTRekT/warden-mac-safety-check-scam-shield/releases/latest/download/Warden.zip) · [Website](https://priyanshugetrekt.github.io/warden-mac-safety-check-scam-shield/) · [Features](#features) · [Screenshots](#screenshots) · [Install](#installation) · [Command line](#command-line) · [FAQ](#faq)
+[**⬇️ Download Warden**](https://github.com/PriyanshuGeTRekT/warden-mac-safety-check-scam-shield/releases/latest/download/Warden.zip) · [Video guide](https://youtu.be/aPH9cBwU980) · [Website](https://priyanshugetrekt.github.io/warden-mac-safety-check-scam-shield/) · [Features](#features) · [Screenshots](#screenshots) · [Install](#installation) · [Command line](#command-line) · [FAQ](#faq)
+
+<br>
+
+<a href="https://github.com/PriyanshuGeTRekT/warden-mac-safety-check-scam-shield/releases/latest"><img src="docs/banner.png" width="100%" alt="Warden: is someone remotely accessing your Mac? Safety Check and scam shield, with the stop sign warning that someone may be controlling the Mac"></a>
 
 <br>
 
@@ -56,6 +60,7 @@ Meanwhile, the most common way people lose money to a computer scam isn't malwar
 
 - [What is Warden?](#what-is-warden)
 - [Features](#features)
+- [Watch the guide](#watch-the-guide)
 - [Screenshots](#screenshots)
 - [Requirements](#requirements)
 - [Installation](#installation)
@@ -65,6 +70,7 @@ Meanwhile, the most common way people lose money to a computer scam isn't malwar
 - [Known limitations](#known-limitations)
 - [FAQ](#faq)
 - [Roadmap](#roadmap)
+- [More free tools](#more-free-tools-by-priyanshugetrekt)
 - [Contributing](#contributing)
 - [License](#license)
 
@@ -103,6 +109,12 @@ One screen covering:
 - `warden audit` prints the same Safety Check, with exit codes and `--json` for scripts.
 - `warden watch` runs the shield in a terminal.
 - Useful for the family IT person checking a parent's Mac.
+
+## Watch the guide
+
+<a href="https://youtu.be/aPH9cBwU980"><img src="https://img.youtube.com/vi/aPH9cBwU980/maxresdefault.jpg" width="560" alt="Watch the Warden video guide on YouTube"></a>
+
+Prefer it short? Watch the Shorts: [Stop tech-support scams before they start](https://youtube.com/shorts/dfWIWjuu0Eg) · [Is someone remotely accessing your Mac?](https://youtube.com/shorts/LDhHixWn3zI)
 
 ## Screenshots
 
@@ -269,6 +281,28 @@ No. It looks for remote-control tools and the common signs of tampering. It does
 - More languages
 
 Ideas and bug reports are welcome in [Issues](https://github.com/PriyanshuGeTRekT/warden-mac-safety-check-scam-shield/issues). See the [changelog](CHANGELOG.md) for what's new in each release.
+
+## More free tools by PriyanshuGeTRekT
+
+| Tool | What it does | Platform |
+|---|---|---|
+| [Hearth](https://github.com/PriyanshuGeTRekT/hearth-simple-mac-for-seniors) | Simple big-button Mac for seniors | macOS |
+| [Mulligan](https://github.com/PriyanshuGeTRekT/mulligan-undo-deleted-files-mac) | Undo deleted files on Mac | macOS |
+| [MacMate](https://github.com/PriyanshuGeTRekT/macmate-macos-all-in-one-tool) | All-in-one menu bar app | macOS |
+| [Claude Profile Switcher](https://github.com/PriyanshuGeTRekT/Claude-Code-Desktop-Switcher) | Several Claude desktop accounts at once (unofficial) | Win · Mac · Linux |
+| [AgentDeck](https://github.com/PriyanshuGeTRekT/AI-harness-Character-creator) | One GUI to configure your AI coding agents | Win · Mac · Linux |
+| [Clash Rekt Bot](https://github.com/PriyanshuGeTRekT/Clashofclans-REKTBOT) | Free Clash of Clans farming bot | Win · Mac · Linux |
+| [SoundFlip](https://github.com/PriyanshuGeTRekT/SoundFlip) | Switch audio output (headset ↔ speakers) with one hotkey | Windows |
+| [PingPulse](https://github.com/PriyanshuGeTRekT/PingPulse) | Live ping, jitter & packet-loss monitor: is it your Wi-Fi or your ISP? | Windows |
+| [ShortsCut](https://github.com/PriyanshuGeTRekT/ShortsCut) | Turn horizontal videos into 9:16 Shorts, TikToks & Reels | Windows |
+| [MonitorPin](https://github.com/PriyanshuGeTRekT/open-app-on-specific-monitor-windows) | Make any app always open on the monitor you choose | Windows |
+| [DingDetective](https://github.com/PriyanshuGeTRekT/find-usb-device-disconnect-sound-windows) | Find the device behind the random USB disconnect sound | Windows |
+| [SleepWhenDone](https://github.com/PriyanshuGeTRekT/shutdown-pc-when-download-finishes) | Shut down or sleep when a download or program finishes | Windows |
+| [WinClicker](https://github.com/PriyanshuGeTRekT/WinClicker) | Auto clicker that clicks in the background | Windows |
+| [Brightness Tray](https://github.com/PriyanshuGeTRekT/Universal-Monitor-Brightness-control) | Brightness slider for every monitor | Windows |
+| [Solstice](https://github.com/PriyanshuGeTRekT/solstice-pc-game-streaming-sunshine-moonlight) | One-click PC game streaming to a ROG Ally / handheld | Windows |
+
+More videos on the [GET REKT YouTube channel](https://www.youtube.com/channel/UCMAALSgiUMjkYTxhzrQhMsg).
 
 ## Contributing
 
